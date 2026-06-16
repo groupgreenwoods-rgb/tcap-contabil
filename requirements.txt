@@ -1,0 +1,6 @@
+groq
+streamlit
+numpy
+scipy
+requests
+duckduckgo_search
